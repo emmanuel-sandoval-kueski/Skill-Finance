@@ -1,0 +1,4 @@
+interface:
+  display_name: "VPC Portfolio"
+  short_description: "Calcula Portfolio VPC por producto"
+  default_prompt: "Use $vpc-portfolio to calculate the Portfolio tables from a monthly LLD CSV folder."
