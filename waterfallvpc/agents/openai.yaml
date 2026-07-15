@@ -1,0 +1,4 @@
+interface:
+  display_name: "Waterfall VPC"
+  short_description: "Automatiza revisiones y preparación del Waterfall VPC de Kueski."
+  default_prompt: "Usa Waterfall VPC para revisar el Daily Portfolio, inspeccionar el Master Waterfall y preparar la automatización del reporte VPC."
